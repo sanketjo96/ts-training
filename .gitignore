@@ -11,3 +11,6 @@ out/
 # Environment variables
 .env
 .env.local
+
+# Saved login sessions
+societyeasy-session.json
